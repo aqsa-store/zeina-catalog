@@ -2,6 +2,9 @@
 (function () {
   'use strict';
 
+  /* HIDE_NO_PHOTO: الأصناف اللي من غير صور متظهرش في الكتالوج — خليها false لو عايز ترجّعها */
+  var HIDE_NO_PHOTO = true;
+
   /* ---------- أيقونات خطية (بديل الصور) ---------- */
   var G = '#B78A22', GL = '#8C6A16';
   function waNum() { var st = (state.data && state.data.store) || {}; return digits(st.whatsapp || ''); }
@@ -110,10 +113,15 @@
     if (!it || it.hidden) return false;
     return it.inStock !== false;
   }
+  function hasPhoto(it) { return !!(it && it.photos && it.photos.length); }
+  function visibleItems() {
+    return items().filter(function (i) { return !i.hidden && (!HIDE_NO_PHOTO || hasPhoto(i)); });
+  }
   function categories() {
-    var set = [];
-    (state.data && state.data.categories || []).forEach(function (c) { if (set.indexOf(c) < 0) set.push(c); });
-    items().forEach(function (i) { if (i.cat && set.indexOf(i.cat) < 0) set.push(i.cat); });
+    var has = {}, set = [];
+    visibleItems().forEach(function (i) { if (i.cat) has[i.cat] = 1; });
+    (state.data && state.data.categories || []).forEach(function (c) { if (has[c] && set.indexOf(c) < 0) set.push(c); });
+    visibleItems().forEach(function (i) { if (i.cat && set.indexOf(i.cat) < 0) set.push(i.cat); });
     return set;
   }
   function cartCount() { var n = 0; for (var k in state.cart) n += state.cart[k]; return n; }
@@ -173,7 +181,7 @@
 
   /* ---------- الصفحة الرئيسية ---------- */
   function renderHome() {
-    var list = items().filter(function (i) { return !i.hidden; });
+    var list = visibleItems();
     var q = state.filter.q.trim().toLowerCase();
     var cat = state.filter.cat;
     var shown = list.filter(function (i) {
@@ -222,7 +230,7 @@
   /* ---------- صفحة الصنف ---------- */
   function renderProduct(id) {
     var it = item(id);
-    if (!it) { $('#app').innerHTML = '<div class="empty"><b>الصنف مش موجود</b><a href="#/" style="color:var(--gold)">رجوع للكتالوج</a></div>'; return; }
+    if (!it || (HIDE_NO_PHOTO && !hasPhoto(it))) { $('#app').innerHTML = '<div class="empty"><b>الصنف مش موجود</b><a href="#/" style="color:var(--gold)">رجوع للكتالوج</a></div>'; return; }
     var av = isAvailable(it);
     var photos = (it.photos || []).slice(0, 12);
     var idx = Math.min(state.photo, Math.max(photos.length - 1, 0));
@@ -232,8 +240,8 @@
     var thumbs = photos.length > 1 ? '<div class="thumbs">' + photos.map(function (p, i) {
       return '<button class="th' + (i === idx ? ' on' : '') + '" data-photo="' + i + '"><img src="' + esc(p) + '" alt="" loading="lazy"></button>';
     }).join('') + '</div>' : '';
-    var similar = items().filter(function (x) { return x.id !== it.id && !x.hidden && x.cat === it.cat; }).slice(0, 6);
-    if (!similar.length) similar = items().filter(function (x) { return x.id !== it.id && !x.hidden; }).slice(0, 6);
+    var similar = visibleItems().filter(function (x) { return x.id !== it.id && x.cat === it.cat; }).slice(0, 6);
+    if (!similar.length) similar = visibleItems().filter(function (x) { return x.id !== it.id; }).slice(0, 6);
     var sim = similar.length ? '<div class="sec" style="margin-top:18px"><h2>أصناف مشابهة</h2><a href="#/" style="font-size:12px;color:var(--gold)">شوف الكل</a></div><div class="grid">' + similar.map(function (i) {
       var a = isAvailable(i);
       return '<article class="card"><a href="#/p/' + encodeURIComponent(i.id) + '">' + thumb(i, 'thumb') + '</a>' +
@@ -379,7 +387,7 @@
 
   window.Catalog = {
     state: state, items: items, item: item, uid: uid, esc: esc, fmt: fmt, money: money,
-    store: store, toast: toast, isAvailable: isAvailable, categories: categories,
+    store: store, toast: toast, isAvailable: isAvailable, hasPhoto: hasPhoto, visibleItems: visibleItems, HIDE_NO_PHOTO: HIDE_NO_PHOTO, categories: categories,
     paintTop: paintTop, paintBadge: paintBadge, saveCart: saveCart, cartCount: cartCount,
     rerender: function () { route(); }, ICONS: ICONS, catIcon: catIcon, thumb: thumb, digits: digits, waLink: waLink
   };
