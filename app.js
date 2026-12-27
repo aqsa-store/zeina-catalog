@@ -7,7 +7,11 @@
 
   /* ---------- أيقونات خطية (بديل الصور) ---------- */
   var G = '#B78A22', GL = '#8C6A16';
-  function waNum() { var st = (state.data && state.data.store) || {}; return digits(st.whatsapp || ''); }
+  /* حماية: لو النسخة اللي اتنشرت جابت رقم الواتساب القديم، نعرض الرقم الجديد */
+  var OLD_PHONES = ['201007577745', '01007577745'];
+  var NEW_WA = '201556655803', NEW_PHONE = '01556655803';
+  function waNum() { var st = (state.data && state.data.store) || {}; var n = digits(st.whatsapp || ''); return OLD_PHONES.indexOf(n) >= 0 ? NEW_WA : n; }
+  function phoneShown(s) { var d = String((s && s.phoneDisplay) || NEW_PHONE); return OLD_PHONES.indexOf(digits(d)) >= 0 ? NEW_PHONE : d; }
   var ICONS = {
     curtain: '<g stroke="' + G + '" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M10 17h44v25c-3.7 5-7.4 5-11 0-3.7 5-7.4 5-11 0-3.7 5-7.4 5-11 0-3.7 5-7.4 5-11 0z" fill="rgba(217,178,76,.12)"/><path d="M6 17h52"/><circle cx="6" cy="17" r="2.4" fill="' + GL + '" stroke="none"/><circle cx="58" cy="17" r="2.4" fill="' + GL + '" stroke="none"/><path d="M21 19v22" stroke-opacity=".45"/><path d="M32 19v22" stroke-opacity=".45"/><path d="M43 19v22" stroke-opacity=".45"/></g>',
     crescent: '<g stroke="' + G + '" stroke-width="2.4" fill="none" stroke-linecap="round"><path d="M38 12a22 22 0 1 0 0 40 26 26 0 1 1 0-40z" fill="rgba(217,178,76,.10)"/><path d="M48 22l2.6 5.6 6 .8-4.4 4.2 1.1 6-5.3-3-5.3 3 1.1-6-4.4-4.2 6-.8z" fill="' + GL + '" stroke="none"/></g>',
@@ -166,7 +170,7 @@
     var d = state.data || { store: { name: 'الأقصى لتجارة الزينة', tagline: '' } };
     var s = d.store || {};
     var num = waNum();
-    var shown = s.phoneDisplay || '01556655803';
+    var shown = phoneShown(s);
     var numLink = num ? '<a class="hnum" href="' + waLink(num) + '" target="_blank" rel="noopener" aria-label="واتساب ' + esc(shown) + '">' + WA_MINI + esc(shown) + '</a>' : '';
     $('#topbar').innerHTML =
       '<div class="lcol"><a class="logo" href="#/" aria-label="الرئيسية">' + logoImg('logoimg') + '</a>' + numLink + '</div>' +
