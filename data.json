@@ -5,7 +5,8 @@
     "currency": "ج.م",
     "phoneNote": "الطلب على واتساب",
     "whatsapp": "201556655803",
-    "phoneDisplay": "01556655803"
+    "phoneDisplay": "01556655803",
+    "delivery": "التوصيل حاليًا داخل المنصورة وطلخا فقط"
   },
   "categories": [
     "فانوس زيت",
@@ -20,17 +21,6 @@
     "فوانيس متنوعة"
   ],
   "items": [
-    {
-      "id": "imy26bjv4mdr",
-      "name": "فرع زينة قماش خيامية 5 متر",
-      "price": 15,
-      "cat": "فروع زينة",
-      "desc": "",
-      "photos": [
-        "photos/pmy3bkf9cbufb5.jpg"
-      ],
-      "inStock": true
-    },
     {
       "id": "it0001",
       "name": "تلفزيون زيت 310-1B",
@@ -88,7 +78,7 @@
         "photos/pmy3bkf9ch93ii.jpg",
         "photos/pmy3bkf9cy2jvk.jpg"
       ],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "it0006",
@@ -104,7 +94,7 @@
         "photos/pmy3bkf9dlk830.jpg",
         "photos/pmy3bkf9dxzv0w.jpg"
       ],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "it0007",
@@ -126,7 +116,7 @@
         "photos/pmy3bkf9d8x893.jpg",
         "photos/pmy3bkf9djwpso.jpg"
       ],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "it0009",
@@ -156,7 +146,7 @@
         "photos/pmy3bkf9dkjwm3.jpg",
         "photos/pmy3bkf9duyu5j.jpg"
       ],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "it0012",
@@ -167,7 +157,7 @@
       "photos": [
         "photos/pmy3bkf9doysci.jpg"
       ],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "it0013",
@@ -180,7 +170,7 @@
         "photos/pmy3bkf9dwdwwu.jpg",
         "photos/pmy3bkf9d2rd4r.jpg"
       ],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "it0014",
@@ -209,7 +199,7 @@
       "photos": [
         "photos/pmy3bkf9d3k4eo.jpg"
       ],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "it0017",
@@ -229,7 +219,7 @@
       "photos": [
         "photos/pmy3bkf9dm6m1o.jpg"
       ],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "it0019",
@@ -240,7 +230,7 @@
       "photos": [
         "photos/pmy3bkf9dj2wzq.jpg"
       ],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "it0020",
@@ -262,7 +252,7 @@
         "photos/pmy3bkf9doitke.jpg",
         "photos/pmy3bkf9dc1nsn.jpg"
       ],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "it0022",
@@ -293,7 +283,7 @@
         "photos/pmy3bkf9dtp7uv.jpg",
         "photos/pmy3bkf9df1639.jpg"
       ],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "it0025",
@@ -315,7 +305,7 @@
         "photos/pmy3bkf9d59av1.jpg",
         "photos/pmy3bkf9dldvtn.jpg"
       ],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "it0027",
@@ -328,7 +318,7 @@
         "photos/pmy3bkf9emum6s.jpg",
         "photos/pmy3bkf9e1ff3a.jpg"
       ],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "it0028",
@@ -398,18 +388,18 @@
       "name": "ستارة كور شخصيات",
       "price": 260,
       "cat": "ستائر",
-      "desc": "",
+      "desc": "سلسلة مصابيح ليد رمضان، 8 كرات كريستال بشخصيات كرتونية، إضاءة ستارة زينة، لون أصفر دافئ، تعمل بالكهرباء",
       "photos": [
-        "photos/pmy4pfhqq87nmh.jpg",
-        "photos/pmy4pfhqqibeph.jpg",
-        "photos/pmy4pfhqqpm6p5.jpg"
+        "photos/pmy66kob7am3nb.jpg",
+        "photos/pmy66kob7udf0i.jpg",
+        "photos/pmy66kob7cyku0.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0036",
       "name": "ستارة هلال ونجمة",
-      "price": 250,
+      "price": 200,
       "cat": "ستائر",
       "desc": "",
       "photos": [
@@ -417,7 +407,7 @@
         "photos/pmy3bkf9euin1c.jpg",
         "photos/pmy3bkf9etjdwa.jpg"
       ],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "it0037",
@@ -501,7 +491,7 @@
         "photos/pmy3bkf9e35i7u.jpg",
         "photos/pmy3bkf9erjfpx.jpg"
       ],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "it0046",
@@ -514,7 +504,7 @@
         "photos/pmy3bkf9e5dj2q.jpg",
         "photos/pmy3bkf9ejpvcx.jpg"
       ],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "it0047",
@@ -535,7 +525,7 @@
         "photos/pmy3bkf9eba3yf.jpg",
         "photos/pmy3bkf9e94toy.jpg"
       ],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "it0049",
@@ -568,7 +558,7 @@
         "photos/pmy3bkf9ejth5h.jpg",
         "photos/pmy3bkf9eyigqb.jpg"
       ],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "it0052",
@@ -591,7 +581,7 @@
         "photos/pmy3bkf9egycqs.jpg",
         "photos/pmy3bkf9eaxryv.jpg"
       ],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "it0054",
@@ -622,11 +612,11 @@
         "photos/pmy3bkf9e9asoo.jpg",
         "photos/pmy3bkf9ez3fq8.jpg"
       ],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "it0057",
-      "name": "رول مشمع كستور",
+      "name": "مشمع سفرة بالمتر كستور",
       "price": 90,
       "cat": "اخري",
       "desc": "مشمع سفرة بالمتر كستور اشكال واوان متعدده \nكل المقاسات علي حسب الطلب",
@@ -642,9 +632,12 @@
       "name": "قماش بصمة بالمتر",
       "price": 90,
       "cat": "اخري",
-      "desc": "",
-      "photos": [],
-      "inStock": false
+      "desc": "قماش خيامية متعدد الاشكال و الالوان  بالمتر او بالتوب",
+      "photos": [
+        "photos/pmy66kob737l9j.jpg",
+        "photos/pmy66kob7sf15y.jpg"
+      ],
+      "inStock": true
     },
     {
       "id": "it0059",
@@ -666,7 +659,7 @@
     },
     {
       "id": "it0061",
-      "name": "كوكيتل 50 متر",
+      "name": "شريط ليد  50 متر  ( وورم - كوكيتل )",
       "price": 300,
       "cat": "ليد كوكيتل",
       "desc": "شريط ليد 50 متر - اصف وورم - كوكتيل",
@@ -675,7 +668,7 @@
         "photos/pmy3bkf9fhuptk.jpg",
         "photos/pmy3bkf9fy6sj4.jpg"
       ],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "it0062",
@@ -694,176 +687,205 @@
       "inStock": true
     },
     {
+      "id": "imy26bjv4mdr",
+      "name": "فرع زينة قماش خيامية 5 متر",
+      "price": 15,
+      "cat": "فروع زينة",
+      "desc": "",
+      "photos": [
+        "photos/pmy3bkf9cbufb5.jpg"
+      ],
+      "inStock": false
+    },
+    {
       "id": "i9s0grr6ktxc",
       "name": "دستة ميدالة فانوس خشب مضيء",
-      "price": 120.0,
+      "price": 120,
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "iu07msf32rie",
       "name": "دستة ميدالة فانوس خشب مربع",
-      "price": 35.0,
+      "price": 35,
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "ic9h68u1tm7p",
       "name": "فانوس خشب شخصيات و صوت",
-      "price": 70.0,
+      "price": 70,
       "cat": "فوانيس متنوعة",
-      "desc": "",
-      "photos": [],
+      "desc": "فانوس خشب شخصيات و صوت متعدد الاشكال",
+      "photos": [
+        "photos/pmy66kob7enyu9.jpg",
+        "photos/pmy66kob7d3ho4.jpg"
+      ],
       "inStock": true
     },
     {
       "id": "itwspu0ko0bg",
       "name": "هلال وفانوس خشب",
-      "price": 120.0,
+      "price": 120,
       "cat": "فوانيس متنوعة",
-      "desc": "",
-      "photos": [],
+      "desc": "هلال وفانوس معلق خشبي انيق",
+      "photos": [
+        "photos/pmy66kob7oeefc.jpg",
+        "photos/pmy66kob7xs7zj.jpg"
+      ],
       "inStock": true
     },
     {
       "id": "izou4n8idub0",
       "name": "مخدة فايبر شخصيات برجلين",
-      "price": 125.0,
+      "price": 125,
       "cat": "اخري",
       "desc": "",
       "photos": [],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "is9u5xsur7tw",
       "name": "مخده فايبر مطبوع ليزر",
-      "price": 90.0,
+      "price": 90,
       "cat": "اخري",
       "desc": "",
       "photos": [],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "isni1tlummu5",
       "name": "لمبة ديسكو",
-      "price": 30.0,
+      "price": 30,
       "cat": "اخري",
-      "desc": "",
-      "photos": [],
+      "desc": "لمبة ديسكو متحركة دوران تلقائى للمناسبات - متعددة الألوان - جودة وكفاءة عالية مع سعر إقتصادى",
+      "photos": [
+        "photos/pmy66kob72hd6a.jpg"
+      ],
       "inStock": true
     },
     {
       "id": "id8wy5jb3w5u",
       "name": "طبلة بلاستيك",
-      "price": 30.0,
+      "price": 30,
       "cat": "اخري",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy66kob7de11m.jpg",
+        "photos/pmy66kob80yjba.jpg"
+      ],
       "inStock": true
     },
     {
       "id": "iy7o39q44f85",
       "name": "فانوس أكلريك كبير",
-      "price": 290.0,
+      "price": 290,
       "cat": "فوانيس متنوعة",
-      "desc": "",
-      "photos": [],
+      "desc": "فانوس أكلريك كبير",
+      "photos": [
+        "photos/pmy66kob8sxolg.jpg",
+        "photos/pmy66kob8dpay1.jpg",
+        "photos/pmy66kob8j723v.jpg"
+      ],
       "inStock": true
     },
     {
       "id": "iplz50spik1w",
       "name": "مفرش ترابيزة سوليفان",
-      "price": 30.0,
+      "price": 30,
       "cat": "اخري",
       "desc": "",
       "photos": [],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "ir3gs0i95i2u",
       "name": "اشكال فوم",
-      "price": null,
+      "price": 0,
       "cat": "اخري",
-      "desc": "",
-      "photos": [],
+      "desc": "اشكال فوم لزق دبل فيس",
+      "photos": [
+        "photos/pmy66kob8b60bq.jpg",
+        "photos/pmy66kob8gdkfr.jpg"
+      ],
       "inStock": true
     },
     {
       "id": "itse9es4v9ss",
       "name": "مفرش مفرغ",
-      "price": null,
+      "price": 0,
       "cat": "اخري",
       "desc": "",
       "photos": [],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "i7x779puo3q6",
       "name": "مغناطيس جولد",
-      "price": 20.0,
+      "price": 20,
       "cat": "اخري",
       "desc": "",
       "photos": [],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "iny2ycrn4j2z",
       "name": "ميدالية صور",
-      "price": 20.0,
+      "price": 20,
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "i52enp5ww9rh",
       "name": "كارت مغناطيس جامبو",
-      "price": 50.0,
+      "price": 50,
       "cat": "اخري",
       "desc": "",
       "photos": [],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "i7lfghanv9so",
       "name": "طاره 1x3",
-      "price": 80.0,
+      "price": 80,
       "cat": "اخري",
       "desc": "",
       "photos": [],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "i7p9k1lz76ye",
       "name": "هلال ونجمة خشبي كبير",
-      "price": null,
+      "price": 0,
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "ivh4r2vut4tw",
       "name": "مغناطيس سلسة",
-      "price": 20.0,
+      "price": 20,
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "is780neu9qav",
       "name": "كارت معوزات",
-      "price": 25.0,
+      "price": 25,
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [],
-      "inStock": true
+      "inStock": false
     }
   ],
-  "updated": "2026-12-26T16:28:25.399Z"
+  "updated": "2026-12-27T18:27:28.914Z"
 }
