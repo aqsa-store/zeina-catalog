@@ -200,7 +200,11 @@
    "price": 75,
    "cat": "رولات بالمتر",
    "desc": "",
-   "photos": [],
+   "photos": [
+    "photos/koshn-basma-01.jpg",
+    "photos/koshn-basma-02.jpg",
+    "photos/koshn-basma-03.jpg"
+   ],
    "inStock": true
   },
   {
@@ -530,8 +534,10 @@
    "cat": "رولات بالمتر",
    "desc": "قماش خيامية متعدد الاشكال و الالوان بالمتر او بالتوب",
    "photos": [
-    "photos/pmy7ipipr4gpgy.jpg",
-    "photos/pmy7ipipryn30h.jpg"
+    "photos/qumash-basma-01.jpg",
+    "photos/qumash-basma-02.jpg",
+    "photos/qumash-basma-03.jpg",
+    "photos/qumash-basma-04.jpg"
    ],
    "inStock": true
   },
@@ -682,7 +688,12 @@
    "price": 125,
    "cat": "تصنيفات أخري",
    "desc": "",
-   "photos": [],
+   "photos": [
+    "photos/makhda-shakhsiyat-01.jpg",
+    "photos/makhda-shakhsiyat-02.jpg",
+    "photos/makhda-shakhsiyat-03.jpg",
+    "photos/makhda-shakhsiyat-04.jpg"
+   ],
    "inStock": true
   },
   {
@@ -691,7 +702,9 @@
    "price": 90,
    "cat": "تصنيفات أخري",
    "desc": "",
-   "photos": [],
+   "photos": [
+    "photos/makhda-fiber-laser-01.jpg"
+   ],
    "inStock": true
   },
   {
@@ -777,7 +790,9 @@
    "price": 50,
    "cat": "تصنيفات أخري",
    "desc": "",
-   "photos": [],
+   "photos": [
+    "photos/kart-magnatis-jumbo-01.jpg"
+   ],
    "inStock": true
   },
   {
@@ -926,9 +941,12 @@
    "price": 25,
    "cat": "تعليقات إكسسوار",
    "desc": "",
-   "photos": [],
+   "photos": [
+    "photos/medalya-skotchy-01.jpg",
+    "photos/medalya-skotchy-02.jpg"
+   ],
    "inStock": true
   }
  ],
- "updated": "2026-12-28T17:34:17.817Z"
+ "updated": "2026-12-28T18:04:11.311Z"
 }
