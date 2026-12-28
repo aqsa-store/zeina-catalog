@@ -67,6 +67,7 @@ header.top{position:sticky;top:0;z-index:20;background:rgba(255,250,240,.93);bac
 .card .off{position:absolute;top:0;inset-inline:0;aspect-ratio:1.25/1;background:rgba(255,250,240,.72);display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line)}
 .card .off span{font-size:12px;font-weight:700;color:#A33B2B;background:#fff;border:1px solid rgba(163,59,43,.32);border-radius:10px;padding:4px 13px;box-shadow:0 2px 8px rgba(120,90,30,.10)}
 .card .cname{font-size:13.5px;font-weight:700;padding:9px 10px 2px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:44px}
+.card .cname bdi,.ptitle bdi,.cinfo b bdi{white-space:nowrap}
 .crow{display:flex;align-items:baseline;gap:4px;padding:0 10px 8px}
 .price{font-size:15px;font-weight:700;color:var(--gold-l)}
 .price i{font-size:10px;font-style:normal;color:var(--muted);font-weight:400}
