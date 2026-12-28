@@ -115,7 +115,9 @@
   function item(id) { return items().filter(function (i) { return i.id === id; })[0]; }
   function isAvailable(it) {
     if (!it || it.hidden) return false;
-    return it.inStock !== false;
+    /* 1.8.59: لازم inStock === true — لو العلم مش موجود في البيانات يبقى «مش متاح»،
+       مش «متاح». قبل كده أي صنف من غير العلم كان بيظهر قابل للطلب. */
+    return it.inStock === true;
   }
   function hasPhoto(it) { return !!(it && it.photos && it.photos.length); }
   function visibleItems() {
