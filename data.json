@@ -390,9 +390,9 @@
       "cat": "ستائر",
       "desc": "سلسلة مصابيح ليد رمضان، 8 كرات كريستال بشخصيات كرتونية، إضاءة ستارة زينة، لون أصفر دافئ، تعمل بالكهرباء",
       "photos": [
-        "photos/pmy7inrz0ptki2.jpg",
-        "photos/pmy7inrz07heup.jpg",
-        "photos/pmy7inrz011lwk.jpg"
+        "photos/pmy7ipipr40nht.jpg",
+        "photos/pmy7ipiprod81z.jpg",
+        "photos/pmy7ipiprjrgif.jpg"
       ],
       "inStock": true
     },
@@ -634,8 +634,8 @@
       "cat": "اخري",
       "desc": "قماش خيامية متعدد الاشكال و الالوان  بالمتر او بالتوب",
       "photos": [
-        "photos/pmy7inrz03dlau.jpg",
-        "photos/pmy7inrz034pgr.jpg"
+        "photos/pmy7ipipr4gpgy.jpg",
+        "photos/pmy7ipipryn30h.jpg"
       ],
       "inStock": true
     },
@@ -722,8 +722,8 @@
       "cat": "فوانيس متنوعة",
       "desc": "فانوس خشب شخصيات و صوت متعدد الاشكال",
       "photos": [
-        "photos/pmy7inrz0n265q.jpg",
-        "photos/pmy7inrz1ljn8k.jpg"
+        "photos/pmy7ipiprliu6l.jpg",
+        "photos/pmy7ipiprlyq6s.jpg"
       ],
       "inStock": true
     },
@@ -734,8 +734,8 @@
       "cat": "فوانيس متنوعة",
       "desc": "هلال وفانوس معلق خشبي انيق",
       "photos": [
-        "photos/pmy7inrz1993wz.jpg",
-        "photos/pmy7inrz1oxv81.jpg"
+        "photos/pmy7ipiprbcutb.jpg",
+        "photos/pmy7ipiprfpnfw.jpg"
       ],
       "inStock": true
     },
@@ -764,7 +764,7 @@
       "cat": "اخري",
       "desc": "لمبة ديسكو متحركة دوران تلقائى للمناسبات - متعددة الألوان - جودة وكفاءة عالية مع سعر إقتصادى",
       "photos": [
-        "photos/pmy7inrz1qzee9.jpg"
+        "photos/pmy7ipipsmvgy5.jpg"
       ],
       "inStock": true
     },
@@ -775,8 +775,8 @@
       "cat": "اخري",
       "desc": "",
       "photos": [
-        "photos/pmy7inrz1hi9up.jpg",
-        "photos/pmy7inrz13txi6.jpg"
+        "photos/pmy7ipipskbo5p.jpg",
+        "photos/pmy7ipipshbt3r.jpg"
       ],
       "inStock": true
     },
@@ -787,9 +787,9 @@
       "cat": "فوانيس متنوعة",
       "desc": "فانوس أكلريك كبير",
       "photos": [
-        "photos/pmy7inrz1jk7aa.jpg",
-        "photos/pmy7inrz1s18pm.jpg",
-        "photos/pmy7inrz1v5uch.jpg"
+        "photos/pmy7ipips0dumw.jpg",
+        "photos/pmy7ipipswrh6a.jpg",
+        "photos/pmy7ipips21qta.jpg"
       ],
       "inStock": true
     },
@@ -809,8 +809,8 @@
       "cat": "اخري",
       "desc": "اشكال فوم لزق دبل فيس",
       "photos": [
-        "photos/pmy7inrz1x31ud.jpg",
-        "photos/pmy7inrz2bnvg6.jpg"
+        "photos/pmy7ipips9wua6.jpg",
+        "photos/pmy7ipipspntv0.jpg"
       ],
       "inStock": true
     },
@@ -830,7 +830,7 @@
       "cat": "اخري",
       "desc": "",
       "photos": [
-        "photos/pmy7inrz2bawjc.jpg"
+        "photos/pmy7ipipskgj1b.jpg"
       ],
       "inStock": true
     },
@@ -859,7 +859,7 @@
       "cat": "اخري",
       "desc": "",
       "photos": [
-        "photos/pmy7inrz23t85p.jpg"
+        "photos/pmy7ipipsq6ref.jpg"
       ],
       "inStock": true
     },
@@ -878,8 +878,10 @@
       "price": 20,
       "cat": "تعليقات إكسسوار",
       "desc": "",
-      "photos": [],
-      "inStock": false
+      "photos": [
+        "photos/pmy7ipipsputvf.jpg"
+      ],
+      "inStock": true
     },
     {
       "id": "is780neu9qav",
@@ -891,5 +893,5 @@
       "inStock": false
     }
   ],
-  "updated": "2026-12-28T16:53:35.195Z"
+  "updated": "2026-12-28T16:54:56.510Z"
 }
