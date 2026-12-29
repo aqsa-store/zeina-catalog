@@ -573,7 +573,9 @@
    "price": 15,
    "cat": "فروع زينة",
    "desc": "",
-   "photos": [],
+   "photos": [
+    "photos/far-waraq-kabir-misr-01.jpg"
+   ],
    "inStock": true
   },
   {
