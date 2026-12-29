@@ -28,7 +28,10 @@
    "price": 150,
    "cat": "ليد كوكيتل",
    "desc": "",
-   "photos": [],
+   "photos": [
+    "photos/khortoom-led-5m-01.jpg",
+    "photos/khortoom-led-5m-02.jpg"
+   ],
    "inStock": true
   },
   {
@@ -73,7 +76,11 @@
    "price": 260,
    "cat": "ستائر",
    "desc": "",
-   "photos": [],
+   "photos": [
+    "photos/setara-shakhsiyat-jardal-01.jpg",
+    "photos/setara-shakhsiyat-jardal-02.jpg",
+    "photos/setara-shakhsiyat-jardal-03.jpg"
+   ],
    "inStock": true
   },
   {
@@ -201,9 +208,9 @@
    "cat": "رولات بالمتر",
    "desc": "",
    "photos": [
-    "photos/koshn-basma-01.jpg",
-    "photos/koshn-basma-02.jpg",
-    "photos/koshn-basma-03.jpg"
+    "photos/koshn-basma-studio-01.jpg",
+    "photos/koshn-basma-studio-02.jpg",
+    "photos/koshn-basma-studio-03.jpg"
    ],
    "inStock": true
   },
@@ -315,7 +322,10 @@
    "price": 1400,
    "cat": "فانوس زيت",
    "desc": "",
-   "photos": [],
+   "photos": [
+    "photos/fanous-310-5-01.jpg",
+    "photos/fanous-310-5-02.jpg"
+   ],
    "inStock": true
   },
   {
@@ -392,6 +402,9 @@
    "cat": "فانوس زيت",
    "desc": "فانوس زيت كلوب كبير",
    "photos": [
+    "photos/fanous-sk41-01.jpg",
+    "photos/fanous-sk41-02.jpg",
+    "photos/fanous-sk41-03.jpg",
     "photos/pmy3bkf9doysci.jpg"
    ],
    "inStock": true
@@ -511,7 +524,10 @@
    "price": 45,
    "cat": "سريا",
    "desc": "",
-   "photos": [],
+   "photos": [
+    "photos/nagma-dahabi-311-01.jpg",
+    "photos/nagma-dahabi-311-02.jpg"
+   ],
    "inStock": true
   },
   {
@@ -841,7 +857,10 @@
    "price": 55,
    "cat": "فانوس زيت",
    "desc": "",
-   "photos": [],
+   "photos": [
+    "photos/albeh-manadeel-01.jpg",
+    "photos/albeh-manadeel-02.jpg"
+   ],
    "inStock": true
   },
   {
@@ -877,7 +896,13 @@
    "price": 150,
    "cat": "تعليقات إكسسوار",
    "desc": "",
-   "photos": [],
+   "photos": [
+    "photos/fanous-adm-03.jpg",
+    "photos/fanous-adm-04.jpg",
+    "photos/fanous-adm-05.jpg",
+    "photos/fanous-adm-01.jpg",
+    "photos/fanous-adm-02.jpg"
+   ],
    "inStock": true
   },
   {
