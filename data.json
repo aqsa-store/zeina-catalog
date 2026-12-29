@@ -849,7 +849,11 @@
    "price": 100,
    "cat": "فوانيس متنوعة",
    "desc": "",
-   "photos": [],
+   "photos": [
+    "photos/fanous-khashab-dhahabi-01.jpg",
+    "photos/fanous-khashab-dhahabi-02.jpg",
+    "photos/fanous-khashab-dhahabi-03.jpg"
+   ],
    "inStock": true
   },
   {
