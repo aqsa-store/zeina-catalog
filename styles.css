@@ -87,8 +87,8 @@ header.top{position:sticky;top:0;z-index:20;background:rgba(255,250,240,.93);bac
 .nav{display:flex;align-items:center;gap:10px;padding:10px 0}
 .nav .back{width:38px;height:38px;border-radius:13px;background:var(--card);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(120,90,30,.06)}
 .nav h2{font-size:16px;font-weight:700}
-.hero{margin:0 0 10px;border-radius:22px;background:radial-gradient(240px 160px at 50% 35%, rgba(199,154,43,.18), transparent 72%),linear-gradient(170deg,#FFFCF5,#F6EBD6);border:1px solid var(--line);position:relative;overflow:hidden;aspect-ratio:1.18/1;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(120,90,30,.07)}
-.hero img{width:100%;height:100%;object-fit:cover}
+.hero{margin:0 0 10px;border-radius:22px;background:radial-gradient(240px 160px at 50% 35%, rgba(199,154,43,.18), transparent 72%),linear-gradient(170deg,#FFFCF5,#F6EBD6);border:1px solid var(--line);position:relative;overflow:hidden;aspect-ratio:1.25/1;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(120,90,30,.07)}
+.hero img{width:100%;height:100%;object-fit:contain}
 .hero svg{width:150px;height:150px}
 .hero .pill{position:absolute;top:12px;inset-inline-start:12px;font-size:11px;padding:4px 11px;border-radius:10px;background:rgba(255,251,242,.94);color:#6B5416;border:1px solid rgba(165,126,28,.35);font-weight:700}
 .hero .gcnt{position:absolute;bottom:10px;inset-inline-end:12px;font-size:11px;padding:3px 9px;border-radius:9px;background:rgba(255,251,242,.94);color:#6B5416;border:1px solid rgba(165,126,28,.3);font-weight:700}
@@ -166,7 +166,7 @@ header.top{position:sticky;top:0;z-index:20;background:rgba(255,250,240,.93);bac
 
 /* صفحة الصنف على الشاشة الكبيرة: الصورة كبيرة بس الاسم والسعر والزر يفضلوا في الشاشة */
 @media(min-width:1000px){
-  .narrow .hero{max-width:460px;margin-inline:auto;aspect-ratio:4/5}
+  .narrow .hero{max-width:520px;margin-inline:auto}
 }
 
 /* ---------- لينك صفحة الشحن في الهيدر ---------- */
