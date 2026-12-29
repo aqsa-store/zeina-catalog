@@ -169,7 +169,7 @@
     var n = cartCount();
     b.textContent = n; if (n) b.removeAttribute('hidden'); else b.setAttribute('hidden', '');
   }
-  var LOGO_SVG = 'assets/logo.svg', LOGO_PNG = 'assets/logo.png';
+  var LOGO_SVG = 'brand/logo-320.png', LOGO_PNG = 'brand/logo.png';
   function logoImg(cls) {
     return '<img class="' + cls + '" src="' + LOGO_SVG + '" alt="' + esc((state.data && state.data.store && state.data.store.name) || 'الأقصى لتجارة الزينة') + '" onerror="this.onerror=null;this.src=\'' + LOGO_PNG + '\'">';
   }
