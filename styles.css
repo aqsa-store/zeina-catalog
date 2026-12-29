@@ -23,7 +23,10 @@ img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 button,input,textarea,select{font:inherit;color:inherit}
 button{background:none;border:0;cursor:pointer}
-.wrap{max-width:760px;margin:0 auto;padding:0 14px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 14px}
+@media(min-width:900px){.wrap{padding:0 24px}}
+/* صفحات التفاصيل والسلة تفضل مقروءة مش بعرض الشبكة كله */
+.narrow{max-width:900px;margin:0 auto}
 
 /* ---------- header ---------- */
 header.top{position:sticky;top:0;z-index:20;background:rgba(255,250,240,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);box-shadow:0 1px 0 rgba(255,255,255,.6) inset}
@@ -59,6 +62,11 @@ header.top{position:sticky;top:0;z-index:20;background:rgba(255,250,240,.93);bac
 .sec span{font-size:11.5px;color:var(--muted)}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-bottom:26px}
 @media(min-width:640px){.grid{grid-template-columns:repeat(3,1fr)}}
+/* شاشة الكمبيوتر: ٤ أعمدة وصور أكبر */
+@media(min-width:1000px){.grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}}
+@media(min-width:1000px){.card .thumb{aspect-ratio:1.12/1}}
+@media(min-width:1000px){.card .cname{font-size:14.5px;min-height:46px}}
+@media(min-width:1000px){.card .add{font-size:14px;padding:11px 10px}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;position:relative;box-shadow:0 3px 12px rgba(120,90,30,.06)}
 .card .thumb{aspect-ratio:1.25/1;background:radial-gradient(120px 80px at 50% 30%, rgba(199,154,43,.16), transparent 70%),var(--card2);display:flex;align-items:center;justify-content:center;position:relative;border-bottom:1px solid var(--line);overflow:hidden}
 .card .thumb img{width:100%;height:100%;object-fit:cover}
@@ -132,6 +140,34 @@ header.top{position:sticky;top:0;z-index:20;background:rgba(255,250,240,.93);bac
 .srow.tot b{color:var(--gold-l);font-size:19px}
 .notes{width:100%;min-height:52px;border-radius:13px;background:var(--card);border:1px dashed rgba(165,126,28,.45);padding:11px 13px;font-size:12.5px;color:var(--txt);outline:none;resize:vertical;margin-top:12px}
 .notes::placeholder{color:var(--muted)}
+
+/* ---------- بيانات الطلب في السلة ---------- */
+.osec{display:flex;align-items:baseline;gap:8px;margin-top:16px}
+.osec h3{font-size:13.5px;color:var(--gold-l)}
+.osec span{font-size:11px;color:var(--muted)}
+.ofields{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:9px}
+.ofield{display:flex;flex-direction:column;gap:4px}
+.ofield.wide{grid-column:1 / -1}
+.ofield label{font-size:11.5px;color:var(--muted)}
+.ofield input{width:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 13px;font-size:13px;color:var(--txt);outline:none;font-family:inherit}
+.ofield input:focus{border-color:var(--gold)}
+.ofield input::placeholder{color:var(--muted)}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.segbtn{height:42px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--muted);font-size:13px;font-family:inherit;transition:.15s}
+.segbtn.on{background:rgba(199,154,43,.16);border-color:var(--gold);color:var(--gold-l);font-weight:700}
+@media(max-width:520px){.ofields{grid-template-columns:1fr}}
+
+/* ---------- قريبًا ---------- */
+.soon-sec{margin-top:26px}
+.soon-sec h2{font-size:16px;color:var(--muted);margin-bottom:12px}
+.soon-grid .card{opacity:.78}
+.soon-grid .card .thumb img{filter:grayscale(.35)}
+.soon-grid .card .add{background:var(--card2);color:var(--muted);border-color:var(--line);font-weight:400}
+
+/* صفحة الصنف على الشاشة الكبيرة: الصورة كبيرة بس الاسم والسعر والزر يفضلوا في الشاشة */
+@media(min-width:1000px){
+  .narrow .hero{max-width:460px;margin-inline:auto;aspect-ratio:4/5}
+}
 .empty{text-align:center;padding:70px 20px;color:var(--muted)}
 .empty svg{margin:0 auto 14px;display:block;opacity:.55}
 .empty b{display:block;color:var(--txt);font-size:16px;margin-bottom:6px}

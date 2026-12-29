@@ -82,6 +82,11 @@
     return !!it && it.price !== null && it.price !== undefined && it.price !== '' && Number(it.price) > 0;
   }
   function priceHtml(it) { return hasPrice(it) ? money(it.price) : 'اطلب السعر'; }
+  /* 1.8.62: الوحدة جاية من ملف النشر (قطعة/متر/دستة/كرتونة) */
+  function unitOf(it) {
+    var u = it && it.unit ? String(it.unit).trim() : '';
+    return (u === 'متر' || u === 'دستة' || u === 'كرتونة') ? u : 'قطعة';
+  }
   function uid() { return 'i' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5); }
   function store(k, v) {
     try {
@@ -198,28 +203,36 @@
     var chips = ['الكل'].concat(categories()).map(function (c) {
       return '<button class="chip' + (c === cat ? ' on' : '') + '" data-cat="' + esc(c) + '">' + esc(c) + '</button>';
     }).join('');
-    var cards = shown.map(function (i) {
+    function cardHtml(i) {
       var av = isAvailable(i);
-      return '<article class="card">' +
+      return '<article class="card' + (av ? '' : ' soon') + '">' +
         '<a href="#/p/' + encodeURIComponent(i.id) + '">' + thumb(i, 'thumb') + '</a>' +
         (i.cat ? '<span class="tag">' + esc(i.cat) + '</span>' : '') +
-        (av ? '' : '<div class="off"><span>غير متاح</span></div>') +
+        (av ? '' : '<div class="off"><span>قريبًا</span></div>') +
         '<a class="cname" href="#/p/' + encodeURIComponent(i.id) + '">' + nameHtml(i.name) + '</a>' +
         '<div class="crow">' + (hasPrice(i)
-          ? '<span class="price">' + money(i.price) + '</span><span class="unit">/ قطعة</span>'
+          ? '<span class="price">' + money(i.price) + '</span><span class="unit">/ ' + unitOf(i) + '</span>'
           : '<span class="price">اطلب السعر</span>') + '</div>' +
         '<button class="add" data-add="' + esc(i.id) + '"' + ((av && hasPrice(i)) ? '' : ' disabled') + '>' + (hasPrice(i) ? '+ أضف للسلة' : 'اطلب السعر') + '</button>' +
         '</article>';
-    }).join('');
+    }
+    /* المتاح في الشبكة الأساسية، وغير المتاح تحت «قريبًا» */
+    var avail = shown.filter(function (i) { return isAvailable(i); });
+    var soon = shown.filter(function (i) { return !isAvailable(i); });
+    var cards = avail.map(cardHtml).join('');
+    var soonBlock = soon.length
+      ? '<div class="sec soon-sec"><h2>قريبًا</h2><span>' + soon.length + ' صنف خلص دلوقتي</span></div><div class="grid soon-grid">' + soon.map(cardHtml).join('') + '</div>'
+      : '';
     $('#app').innerHTML =
       '<div class="search"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="#A08A66" stroke-width="1.9" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>' +
       '<input id="q" type="search" inputmode="search" placeholder="ابحث عن صنف… فانوس، ستارة، ليد" value="' + esc(state.filter.q) + '">' +
       (state.filter.q ? '<button id="qclear" aria-label="مسح"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#A08A66" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' : '') +
       '</div>' +
       '<div class="chips">' + chips + '</div>' +
-      '<div class="sec"><h2>' + (q || cat !== 'الكل' ? 'نتيجة البحث' : 'الأصناف') + '</h2><span>' + shown.length + ' صنف · الأسعار بالجنيه</span></div>' +
-      (shown.length ? '<div class="grid">' + cards + '</div>'
-        : '<div class="empty"><b>مفيش صنف بالاسم ده</b>جرّب كلمة تانية أو اختار قسم مختلف</div>');
+      '<div class="sec"><h2>' + (q || cat !== 'الكل' ? 'نتيجة البحث' : 'الأصناف') + '</h2><span>' + avail.length + ' صنف متاح' + (soon.length ? ' · ' + soon.length + ' قريبًا' : '') + ' · الأسعار بالجنيه</span></div>' +
+      (avail.length ? '<div class="grid">' + cards + '</div>'
+        : (soon.length ? '' : '<div class="empty"><b>مفيش صنف بالاسم ده</b>جرّب كلمة تانية أو اختار قسم مختلف</div>')) +
+      soonBlock;
 
     var qi = $('#q');
     if (qi) {
@@ -250,8 +263,8 @@
     if (!similar.length) similar = visibleItems().filter(function (x) { return x.id !== it.id; }).slice(0, 6);
     var sim = similar.length ? '<div class="sec" style="margin-top:18px"><h2>أصناف مشابهة</h2><a href="#/" style="font-size:12px;color:var(--gold)">شوف الكل</a></div><div class="grid">' + similar.map(function (i) {
       var a = isAvailable(i);
-      return '<article class="card"><a href="#/p/' + encodeURIComponent(i.id) + '">' + thumb(i, 'thumb') + '</a>' +
-        (i.cat ? '<span class="tag">' + esc(i.cat) + '</span>' : '') + (a ? '' : '<div class="off"><span>غير متاح</span></div>') +
+      return '<article class="card' + (a ? '' : ' soon') + '"><a href="#/p/' + encodeURIComponent(i.id) + '">' + thumb(i, 'thumb') + '</a>' +
+        (i.cat ? '<span class="tag">' + esc(i.cat) + '</span>' : '') + (a ? '' : '<div class="off"><span>قريبًا</span></div>') +
         '<a class="cname" href="#/p/' + encodeURIComponent(i.id) + '">' + nameHtml(i.name) + '</a>' +
         '<div class="crow"><span class="price">' + priceHtml(i) + '</span></div></article>';
     }).join('') + '</div>' : '';
@@ -263,7 +276,7 @@
     var phoneBtns = pnum ? '<a class="cta g" target="_blank" rel="noopener" href="' + waLink(pnum, pmsg) + '">' + WA_ICON + ' أرسل على واتساب</a>' : '';
 
     $('#app').innerHTML =
-      '<div class="nav"><a class="back" href="#/" aria-label="رجوع"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="' + G + '" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a><h2>تفاصيل الصنف</h2></div>' +
+      '<div class="narrow"><div class="nav"><a class="back" href="#/" aria-label="رجوع"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="' + G + '" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a><h2>تفاصيل الصنف</h2></div>' +
       '<div class="hero">' +
       (it.cat ? '<span class="pill">' + esc(it.cat) + '</span>' : '') +
       heroInner +
@@ -273,6 +286,7 @@
       '</div>' + thumbs +
       '<h2 class="ptitle">' + nameHtml(it.name) + '</h2>' +
       '<div class="prow"><span class="big">' + priceHtml(it) + '</span>' +
+      (hasPrice(it) ? '<span class="unit">/ ' + unitOf(it) + '</span>' : '') +
       (av ? '<span class="stock"><b></b>متاح</span>' : '<span class="stock out"><b></b>غير متاح</span>') + '</div>' +
       '<div class="meta">' + (it.cat ? '<span>' + esc(it.cat) + '</span>' : '') + (it.meta || []).map(function (m) { return '<span>' + esc(m) + '</span>'; }).join('') + '</div>' +
       (it.desc ? '<div class="desc">' + esc(it.desc) + '</div>' : '') +
@@ -283,7 +297,7 @@
       '</div>' +
       '<div class="note">' + (!hasPrice(it) ? 'السعر بيتحدد على واتساب — كلّمنا ونقولك السعر والتوفر'
         : (av ? 'تقدر تجمع كذا صنف في السلة وتبعتهم في رسالة واحدة' : 'الصنف ده خلص — كلّمنا على واتساب ونقولك إمتى يوصل')) + '</div>' +
-      sim;
+      sim + '</div>';
 
     $$('[data-photo]').forEach(function (b) {
       b.addEventListener('click', function () { state.photo = Number(b.getAttribute('data-photo')); renderProduct(id); });
@@ -307,35 +321,59 @@
       return '<div class="citem">' +
         '<a href="#/p/' + encodeURIComponent(it.id) + '">' + thumb(it, 'cth') + '</a>' +
         '<div class="cinfo"><b>' + nameHtml(it.name) + '</b><span>' + (hasPrice(it)
-          ? '<em>' + fmt(it.price) + ' ج.م</em> للقطعة · الإجمالي ' + fmt(it.price * l.qty) + ' ج.م'
+          ? '<em>' + fmt(it.price) + ' ج.م</em> / ' + unitOf(it) + ' · الإجمالي ' + fmt(it.price * l.qty) + ' ج.م'
           : '<em>السعر عند الطلب</em>') + '</span>' + (av ? '' : ' <span style="color:#F0A8A8">· غير متاح</span>') + '</div>' +
         '<div class="qty"><button class="qb" data-dec="' + esc(it.id) + '" aria-label="أقل">−</button><span class="qn">' + l.qty + '</span><button class="qb" data-inc="' + esc(it.id) + '" aria-label="أكتر">+</button></div>' +
         '</div>';
     }).join('');
 
+    /* 1.8.66: بيانات العميل بتتحفظ على الجهاز — الطلب يطلع أمر شراء جاهز */
+    var b = state.buyer || (state.buyer = store('aqsa.buyer') || { name: '', gov: '', addr: '', type: 'جملة' });
+    function segBtn(t) { return '<button type="button" class="segbtn' + (b.type === t ? ' on' : '') + '" data-otype="' + t + '">' + t + '</button>'; }
+
     $('#app').innerHTML =
-      '<div class="nav"><a class="back" href="#/" aria-label="رجوع"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="' + G + '" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a><h2>سلة الطلب</h2>' +
+      '<div class="narrow"><div class="nav"><a class="back" href="#/" aria-label="رجوع"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="' + G + '" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a><h2>سلة الطلب</h2>' +
       '<button id="clear" style="margin-inline-start:auto;color:var(--muted);font-size:12px">مسح السلة</button></div>' +
       rows +
-      '<textarea class="notes" id="notes" placeholder="ملاحظات على الطلب (اختياري) · مثال: العنوان بالتفصيل">' + esc(state.notes) + '</textarea>' +
+      '<div class="osec"><h3>بيانات الطلب</h3><span>بتدخل في الرسالة أوتوماتيك</span></div>' +
+      '<div class="ofields">' +
+      '<div class="ofield"><label for="b-name">الاسم</label><input id="b-name" autocomplete="name" placeholder="اسمك" value="' + esc(b.name) + '"></div>' +
+      '<div class="ofield"><label for="b-gov">المحافظة</label><input id="b-gov" autocomplete="address-level1" placeholder="المنصورة / طلخا" value="' + esc(b.gov) + '"></div>' +
+      '<div class="ofield wide"><label for="b-addr">العنوان بالتفصيل</label><input id="b-addr" autocomplete="street-address" placeholder="الشارع · علامة مميزة · رقم البيت" value="' + esc(b.addr) + '"></div>' +
+      '<div class="ofield wide"><label>نوع الطلب</label><div class="seg">' + segBtn('جملة') + segBtn('قطاعي') + '</div></div>' +
+      '</div>' +
+      '<textarea class="notes" id="notes" placeholder="ملاحظات على الطلب (اختياري) · مثال: ميعاد التسليم">' + esc(state.notes) + '</textarea>' +
       '<div class="csum">' +
-      '<div class="srow"><span>عدد القطع</span><span>' + count + ' قطعة</span></div>' +
+      '<div class="srow"><span>عدد الأصناف/الكميات</span><span>' + count + '</span></div>' +
       '<div class="srow"><span>المجموع الفرعي</span><span>' + fmt(total) + ' ج.م</span></div>' +
       (cartAskCount() ? '<div class="srow"><span>أصناف بالسعر عند الطلب</span><span>' + cartAskCount() + '</span></div>' : '') +
       '<div class="srow tot"><span>الإجمالي</span><b>' + fmt(total) + ' ج.م</b></div>' +
       '</div>' +
       '<div class="btns" style="margin-top:10px"><button class="cta g" id="send">' + WA_ICON + ' أرسل على واتساب</button></div>' +
-      '<div class="note">الرسالة بتوصل جاهزة: كل صنف وكميته وسعره، والإجمالي تحت</div>';
+      '<div class="note">الرسالة بتوصل جاهزة: الأصناف والكميات والإجمالي وبياناتك — والإرسال مش تأكيد نهائي، بنأكد معاك على واتساب</div></div>';
 
     $$('[data-inc]').forEach(function (b) { b.addEventListener('click', function () { var id = b.getAttribute('data-inc'); setQty(id, (state.cart[id] || 0) + 1); }); });
     $$('[data-dec]').forEach(function (b) { b.addEventListener('click', function () { var id = b.getAttribute('data-dec'); setQty(id, (state.cart[id] || 0) - 1); }); });
     var nt = $('#notes'); if (nt) nt.addEventListener('input', function () { state.notes = nt.value; store('aqsa.notes', nt.value); });
+    [['#b-name', 'name'], ['#b-gov', 'gov'], ['#b-addr', 'addr']].forEach(function (pair) {
+      var el = $(pair[0]); if (!el) return;
+      el.addEventListener('input', function () { b[pair[1]] = el.value; store('aqsa.buyer', b); });
+    });
+    $$('[data-otype]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        b.type = btn.getAttribute('data-otype'); store('aqsa.buyer', b);
+        $$('.segbtn').forEach(function (x) { x.classList.toggle('on', x === btn); });
+      });
+    });
     var cl = $('#clear'); if (cl) cl.addEventListener('click', function () { state.cart = {}; saveCart(); renderCart(); });
     var sd = $('#send');
     if (sd) sd.addEventListener('click', function () {
       var lines2 = cartLines().filter(function (l) { return isAvailable(l.item); });
       if (!lines2.length) { toast('مفيش أصناف متاحة في السلة'); return; }
-      var t = 'الطلب من كتالوج ' + ((state.data.store && state.data.store.name) || 'الأقصى لتجارة الزينة') + '\n';
+      if (!b.name.trim()) { toast('اكتب الاسم الأول'); var f1 = $('#b-name'); if (f1) f1.focus(); return; }
+      if (!b.gov.trim()) { toast('اكتب المحافظة'); var f2 = $('#b-gov'); if (f2) f2.focus(); return; }
+      if (!b.addr.trim()) { toast('اكتب العنوان بالتفصيل'); var f3 = $('#b-addr'); if (f3) f3.focus(); return; }
+      var t = 'طلب شراء — كتالوج ' + ((state.data.store && state.data.store.name) || 'الأقصى لتجارة الزينة') + '\n';
       t += '------------------------\n';
       lines2.forEach(function (l, i) {
         t += (i + 1) + ') ' + nameText(l.item.name) + '\n';
@@ -347,7 +385,14 @@
       t += 'الإجمالي: ' + fmt(lines2.reduce(function (s, l) { return s + (hasPrice(l.item) ? l.item.price * l.qty : 0); }, 0)) + ' ج.م';
       var ask = lines2.filter(function (l) { return !hasPrice(l.item); }).length;
       if (ask) t += '\n(وفي ' + ask + ' صنف سعره عند الطلب)';
-      if (state.notes.trim()) t += '\nملاحظات: ' + state.notes.trim();
+      t += '\n------------------------\n';
+      t += 'نوع الطلب: ' + b.type + '\n';
+      t += 'الاسم: ' + b.name.trim() + '\n';
+      t += 'المحافظة: ' + b.gov.trim() + '\n';
+      t += 'العنوان: ' + b.addr.trim() + '\n';
+      if (state.notes.trim()) t += 'ملاحظات: ' + state.notes.trim() + '\n';
+      t += '------------------------\n';
+      t += 'الإرسال مش تأكيد نهائي — بنأكد معاك الطلب والتوفر والتوصيل أول ما نرد.';
       var num = waNum();
       if (!num) { toast('مفيش رقم واتساب متسجل'); return; }
       window.open(waLink(num, t), '_blank');
