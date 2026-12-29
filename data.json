@@ -972,7 +972,19 @@
     "photos/medalya-skotchy-02.jpg"
    ],
    "inStock": true
+  },
+  {
+   "id": "92e85b1c-4831-4397-abfc-c1de4764f593",
+   "name": "تعليقات ورق اشكال رمضان",
+   "price": 20,
+   "cat": "تعليقات إكسسوار",
+   "desc": "",
+   "photos": [
+    "photos/taleqat-waraq-01.jpg",
+    "photos/taleqat-waraq-02.jpg"
+   ],
+   "inStock": true
   }
  ],
- "updated": "2026-12-28T18:04:11.311Z"
+ "updated": "2026-12-29T13:25:00.000Z"
 }
