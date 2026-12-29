@@ -663,7 +663,10 @@
    "price": 120,
    "cat": "تعليقات إكسسوار",
    "desc": "",
-   "photos": [],
+   "photos": [
+    "photos/dasta-fanous-modi-01.jpg",
+    "photos/dasta-fanous-modi-02.jpg"
+   ],
    "inStock": true
   },
   {
