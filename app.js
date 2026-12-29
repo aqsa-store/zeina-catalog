@@ -182,12 +182,14 @@
     $('#topbar').innerHTML =
       '<div class="lcol"><a class="logo" href="#/" aria-label="الرئيسية">' + logoImg('logoimg') + '</a>' + numLink + '</div>' +
       '<div class="brand"><h1>' + esc(s.name || 'الأقصى لتجارة الزينة') + '</h1><span>' + esc(s.tagline || 'زينة رمضان · جملة وقطاعي') + '</span></div>' +
+      '<a class="hlink" href="#/info"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="' + G + '" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v8H3z"/><path d="M14 10h4l3 3v2h-7z"/><circle cx="6.5" cy="17.5" r="1.6"/><circle cx="17.5" cy="17.5" r="1.6"/></svg><span class="hfull">الشحن والاستبدال</span><span class="hshort">الشحن</span></a>' +
       '<a class="hicon" href="#/cart" aria-label="السلة"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="' + G + '" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16l-1.4 12.2a2 2 0 0 1-2 1.8H7.4a2 2 0 0 1-2-1.8z"/><path d="M8.5 7V5.6a3.5 3.5 0 0 1 7 0V7"/></svg><i class="badge" id="cartbadge" hidden>0</i></a>';
     paintBadge();
     $('#foot').innerHTML =
       '<div class="fcol">' + logoImg('flogo') +
       (num ? '<a class="fnum" href="' + waLink(num) + '" target="_blank" rel="noopener">' + WA_MINI + esc(shown) + '</a>' : '') +
-      '<span class="fnote">' + esc(s.name || 'الأقصى لتجارة الزينة') + (s.phoneNote ? ' · ' + esc(s.phoneNote) : '') + '</span></div>';
+      '<span class="fnote">' + esc(s.name || 'الأقصى لتجارة الزينة') + (s.phoneNote ? ' · ' + esc(s.phoneNote) : '') + '</span>' +
+      '<nav class="flinks"><a href="#/">الأصناف</a><span>·</span><a href="#/info">الطلب والشحن والاستبدال</a><span>·</span><a href="#/cart">السلة</a></nav></div>';
   }
 
   /* ---------- الصفحة الرئيسية ---------- */
@@ -399,6 +401,27 @@
     });
   }
 
+  /* ---------- صفحة الطلب والشحن والاستبدال ---------- */
+  function renderInfo() {
+    $('#app').innerHTML = '<div class="narrow">' +
+      '<div class="nav"><a class="back" href="#/" aria-label="رجوع"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="' + G + '" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a><h2>الطلب والشحن والاستبدال</h2></div>' +
+      '<section class="isec"><h3>الشحن</h3><ul>' +
+      '<li>بنوصل حاليًا: المنصورة وطلخا ونبروه. وباقي المحافظات قريبًا.</li>' +
+      '<li>تكلفة الشحن بتتحدد حسب المكان، وبنأكدها مع العميل قبل الشحن.</li>' +
+      '</ul></section>' +
+      '<section class="isec"><h3>الاستبدال والإرجاع</h3><ul>' +
+      '<li>لو الصنف فيه عيب: الاستبدال أو الإرجاع على حساب الشركة.</li>' +
+      '<li>لو العميل غيّر رأيه: بنرجّعه، وتكاليف الشحن على العميل.</li>' +
+      '</ul></section>' +
+      '<section class="isec"><h3>الطلب</h3><ol class="isteps">' +
+      '<li>من الكتالوج: أضف للسلة</li>' +
+      '<li>اكتب الاسم والمحافظة والعنوان</li>' +
+      '<li>اختار نوع الطلب وابعت على واتساب</li>' +
+      '</ol><p class="inote">الإرسال مش تأكيد نهائي لحد ما نرد ونأكد الطلب والتوفر.</p></section>' +
+      '<a class="btn gold wide iback" href="#/">شوف الأصناف</a>' +
+      '</div>';
+  }
+
   /* ---------- الراوتر ---------- */
   function route() {
     var h = location.hash || '#/';
@@ -406,6 +429,7 @@
     paintTop();
     if (h.indexOf('#/p/') === 0) { renderProduct(decodeURIComponent(h.slice(4))); window.scrollTo(0, 0); return; }
     if (h.indexOf('#/cart') === 0) { renderCart(); window.scrollTo(0, 0); return; }
+    if (h.indexOf('#/info') === 0) { renderInfo(); window.scrollTo(0, 0); return; }
     renderHome();
   }
   function render() { route(); }
