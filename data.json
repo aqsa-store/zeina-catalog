@@ -32,7 +32,8 @@
     "photos/khortoom-led-5m-01.jpg",
     "photos/khortoom-led-5m-02.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0033",
@@ -41,7 +42,8 @@
    "cat": "ستائر",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0030",
@@ -50,7 +52,8 @@
    "cat": "ستائر",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0031",
@@ -59,7 +62,8 @@
    "cat": "ستائر",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0032",
@@ -68,12 +72,13 @@
    "cat": "ستائر",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0034",
-   "name": "ستارة شخصيات جردل",
-   "price": 260,
+   "name": "ستارة حلقات شخصيات (جردل)",
+   "price": 300,
    "cat": "ستائر",
    "desc": "",
    "photos": [
@@ -81,7 +86,8 @@
     "photos/setara-shakhsiyat-jardal-02.jpg",
     "photos/setara-shakhsiyat-jardal-03.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0026",
@@ -94,7 +100,8 @@
     "photos/pmy3bkf9d59av1.jpg",
     "photos/pmy3bkf9dldvtn.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0023",
@@ -103,7 +110,8 @@
    "cat": "تعليقات إكسسوار",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0024",
@@ -116,7 +124,8 @@
     "photos/pmy3bkf9dtp7uv.jpg",
     "photos/pmy3bkf9df1639.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0027",
@@ -129,7 +138,8 @@
     "photos/pmy3bkf9emum6s.jpg",
     "photos/pmy3bkf9e1ff3a.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0029",
@@ -138,7 +148,8 @@
    "cat": "تعليقات إكسسوار",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0020",
@@ -147,16 +158,18 @@
    "cat": "تعليقات إكسسوار",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0025",
-   "name": "فانوس صور كبير",
-   "price": 170,
+   "name": "فانوس بلازما كبير (40 سم)",
+   "price": 190,
    "cat": "تعليقات إكسسوار",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0046",
@@ -169,7 +182,8 @@
     "photos/pmy3bkf9e5dj2q.jpg",
     "photos/pmy3bkf9ejpvcx.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0045",
@@ -181,7 +195,8 @@
     "photos/pmy3bkf9e35i7u.jpg",
     "photos/pmy3bkf9erjfpx.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0043",
@@ -190,7 +205,8 @@
    "cat": "سريا",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0044",
@@ -199,7 +215,8 @@
    "cat": "سريا",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0059",
@@ -212,7 +229,8 @@
     "photos/koshn-basma-studio-02.jpg",
     "photos/koshn-basma-studio-03.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0015",
@@ -221,7 +239,8 @@
    "cat": "فانوس زيت",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0017",
@@ -230,7 +249,8 @@
    "cat": "فانوس زيت",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0004",
@@ -245,7 +265,8 @@
     "photos/pmy4haqym991rn.jpg",
     "photos/pmy4haqym4qbq2.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0003",
@@ -259,7 +280,8 @@
     "photos/pmy4haqymbayz4.jpg",
     "photos/pmy4haqymtnvpc.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0005",
@@ -271,7 +293,8 @@
     "photos/pmy3bkf9ch93ii.jpg",
     "photos/pmy3bkf9cy2jvk.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0002",
@@ -280,7 +303,8 @@
    "cat": "فانوس زيت",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0001",
@@ -289,7 +313,8 @@
    "cat": "فانوس زيت",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0008",
@@ -302,7 +327,8 @@
     "photos/pmy3bkf9d8x893.jpg",
     "photos/pmy3bkf9djwpso.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0011",
@@ -314,7 +340,8 @@
     "photos/pmy3bkf9dkjwm3.jpg",
     "photos/pmy3bkf9duyu5j.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0010",
@@ -327,7 +354,8 @@
     "photos/fanous-310-5-02.jpg",
     "photos/fanous-310-5-03.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0009",
@@ -336,7 +364,8 @@
    "cat": "فانوس زيت",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0006",
@@ -352,7 +381,8 @@
     "photos/pmy3bkf9dlk830.jpg",
     "photos/pmy3bkf9dxzv0w.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0007",
@@ -361,7 +391,8 @@
    "cat": "فانوس زيت",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0016",
@@ -372,7 +403,8 @@
    "photos": [
     "photos/pmy3bkf9d3k4eo.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0014",
@@ -381,7 +413,8 @@
    "cat": "فانوس زيت",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0013",
@@ -394,7 +427,8 @@
     "photos/pmy3bkf9dwdwwu.jpg",
     "photos/pmy3bkf9d2rd4r.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0012",
@@ -408,7 +442,8 @@
     "photos/fanous-sk41-03.jpg",
     "photos/pmy3bkf9doysci.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0049",
@@ -417,7 +452,8 @@
    "cat": "فانوس ستاليس",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0050",
@@ -430,7 +466,8 @@
     "photos/stalis-443-02.jpg",
     "photos/stalis-443-03.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0052",
@@ -439,7 +476,8 @@
    "cat": "فانوس ستاليس",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0048",
@@ -451,7 +489,8 @@
     "photos/pmy3bkf9eba3yf.jpg",
     "photos/pmy3bkf9e94toy.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0051",
@@ -464,7 +503,8 @@
     "photos/pmy3bkf9ejth5h.jpg",
     "photos/pmy3bkf9eyigqb.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0062",
@@ -480,7 +520,8 @@
     "photos/pmy4haqynncfsg.jpg",
     "photos/pmy4haqyn8zbg9.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0061",
@@ -493,7 +534,8 @@
     "photos/pmy3bkf9fhuptk.jpg",
     "photos/pmy3bkf9fy6sj4.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0036",
@@ -506,7 +548,8 @@
     "photos/pmy3bkf9euin1c.jpg",
     "photos/pmy3bkf9etjdwa.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0035",
@@ -519,7 +562,8 @@
     "photos/pmy7ipiprod81z.jpg",
     "photos/pmy7ipiprjrgif.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0047",
@@ -531,7 +575,8 @@
     "photos/nagma-dahabi-311-01.jpg",
     "photos/nagma-dahabi-311-02.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0057",
@@ -544,7 +589,8 @@
     "photos/pmy4haqyneihej.jpg",
     "photos/pmy4haqynr7kh2.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "متر"
   },
   {
    "id": "it0058",
@@ -558,7 +604,8 @@
     "photos/qumash-basma-03.jpg",
     "photos/qumash-basma-04.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "متر"
   },
   {
    "id": "it0037",
@@ -567,7 +614,8 @@
    "cat": "فروع زينة",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0042",
@@ -578,7 +626,8 @@
    "photos": [
     "photos/far-waraq-kabir-misr-01.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0040",
@@ -589,7 +638,8 @@
    "photos": [
     "photos/far-waraq-saghir-01.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0054",
@@ -598,7 +648,8 @@
    "cat": "بوكسات وهدايا",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0053",
@@ -612,7 +663,8 @@
     "photos/pmy3bkf9egycqs.jpg",
     "photos/pmy3bkf9eaxryv.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0055",
@@ -621,7 +673,8 @@
    "cat": "بوكسات وهدايا",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0056",
@@ -634,34 +687,38 @@
     "photos/pmy3bkf9e9asoo.jpg",
     "photos/pmy3bkf9ez3fq8.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0038",
-   "name": "فرع فورمة ورق",
-   "price": 7.5,
+   "name": "فرع ورق فورمة",
+   "price": 10,
    "cat": "فروع زينة",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0039",
-   "name": "فرع مثلث زجزاج",
-   "price": 7.5,
+   "name": "فرع ورق مثلث زجزاج",
+   "price": 10,
    "cat": "فروع زينة",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0041",
    "name": "فرع ورق فوانيس",
-   "price": 7.5,
+   "price": 10,
    "cat": "فروع زينة",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "i9s0grr6ktxc",
@@ -673,7 +730,8 @@
     "photos/dasta-fanous-modi-01.jpg",
     "photos/dasta-fanous-modi-02.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "iu07msf32rie",
@@ -682,7 +740,8 @@
    "cat": "تعليقات إكسسوار",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "ic9h68u1tm7p",
@@ -694,7 +753,8 @@
     "photos/pmy7ipiprliu6l.jpg",
     "photos/pmy7ipiprlyq6s.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "itwspu0ko0bg",
@@ -706,7 +766,8 @@
     "photos/pmy7ipiprbcutb.jpg",
     "photos/pmy7ipiprfpnfw.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "izou4n8idub0",
@@ -720,7 +781,8 @@
     "photos/makhda-shakhsiyat-03.jpg",
     "photos/makhda-shakhsiyat-04.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "is9u5xsur7tw",
@@ -731,7 +793,8 @@
    "photos": [
     "photos/makhda-fiber-laser-01.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "isni1tlummu5",
@@ -742,7 +805,8 @@
    "photos": [
     "photos/pmy7ipipsmvgy5.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "id8wy5jb3w5u",
@@ -754,7 +818,8 @@
     "photos/pmy7ipipskbo5p.jpg",
     "photos/pmy7ipipshbt3r.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "iy7o39q44f85",
@@ -767,7 +832,8 @@
     "photos/pmy7ipipswrh6a.jpg",
     "photos/pmy7ipips21qta.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "iplz50spik1w",
@@ -776,7 +842,8 @@
    "cat": "تصنيفات أخري",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "ir3gs0i95i2u",
@@ -788,7 +855,8 @@
     "photos/pmy7ipips9wua6.jpg",
     "photos/pmy7ipipspntv0.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "i7x779puo3q6",
@@ -799,7 +867,8 @@
    "photos": [
     "photos/pmy7ipipskgj1b.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "iny2ycrn4j2z",
@@ -811,7 +880,8 @@
     "photos/medalya-sowar-01.jpg",
     "photos/medalya-sowar-02.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "i52enp5ww9rh",
@@ -822,7 +892,8 @@
    "photos": [
     "photos/kart-magnatis-jumbo-01.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "i7lfghanv9so",
@@ -833,7 +904,8 @@
    "photos": [
     "photos/pmy7ipipsq6ref.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "ivh4r2vut4tw",
@@ -844,7 +916,8 @@
    "photos": [
     "photos/pmy7ipipsputvf.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "is780neu9qav",
@@ -853,7 +926,8 @@
    "cat": "تعليقات إكسسوار",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it7394486",
@@ -866,7 +940,8 @@
     "photos/fanous-khashab-dhahabi-02.jpg",
     "photos/fanous-khashab-dhahabi-03.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it7394487",
@@ -878,7 +953,8 @@
     "photos/albeh-manadeel-01.jpg",
     "photos/albeh-manadeel-02.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it7394488",
@@ -887,7 +963,8 @@
    "cat": "تصنيفات أخري",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "itse9es4v9ss",
@@ -896,7 +973,8 @@
    "cat": "تصنيفات أخري",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "i7p9k1lz76ye",
@@ -905,11 +983,12 @@
    "cat": "تعليقات إكسسوار",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0028",
-   "name": "فانوس عضم وورم صغير (366)",
+   "name": "فانوس ليد وورم صغير (366)",
    "price": 150,
    "cat": "تعليقات إكسسوار",
    "desc": "",
@@ -920,7 +999,8 @@
     "photos/fanous-adm-01.jpg",
     "photos/fanous-adm-02.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0021",
@@ -933,7 +1013,8 @@
     "photos/pmy3bkf9doitke.jpg",
     "photos/pmy3bkf9dc1nsn.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0022",
@@ -942,7 +1023,8 @@
    "cat": "تعليقات إكسسوار",
    "desc": "",
    "photos": [],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0019",
@@ -953,7 +1035,8 @@
    "photos": [
     "photos/dasta-medalya-fanous-sada-01.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it0018",
@@ -964,7 +1047,8 @@
    "photos": [
     "photos/pmy3bkf9dm6m1o.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "imy26bjv4mdr",
@@ -975,7 +1059,8 @@
    "photos": [
     "photos/pmy3bkf9cbufb5.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "it7394489",
@@ -987,20 +1072,32 @@
     "photos/medalya-skotchy-trend-01.jpg",
     "photos/medalya-skotchy-trend-02.jpg"
    ],
-   "inStock": true
+   "inStock": true,
+   "unit": "قطعة"
   },
   {
    "id": "92e85b1c-4831-4397-abfc-c1de4764f593",
    "name": "تعليقات ورق اشكال رمضان",
-   "price": 20,
+   "price": 25,
    "cat": "تعليقات إكسسوار",
    "desc": "",
    "photos": [
     "photos/taleqat-waraq-01.jpg",
     "photos/taleqat-waraq-02.jpg"
    ],
+   "inStock": true,
+   "unit": "قطعة"
+  },
+  {
+   "id": "003d73f5-7032-4d6b-8f3a-098b5fa74543",
+   "name": "قماش خيامية شعبي",
+   "price": 30,
+   "cat": "رولات بالمتر",
+   "unit": "متر",
+   "desc": "",
+   "photos": [],
    "inStock": true
   }
  ],
- "updated": "2026-12-29T13:25:00.000Z"
+ "updated": "2026-12-31T17:02:09.000Z"
 }
